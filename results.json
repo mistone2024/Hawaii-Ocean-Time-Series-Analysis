@@ -1,10 +1,10 @@
 {
   "option": "A",
   "A_hot": {
-    "ph_trend_per_decade": null,
-    "ph_trend_stderr_per_decade": null,
-    "n_surface_ph_samples": null,
-    "sep_minus_apr_mean_surface_ph": null
+    "ph_trend_per_decade": -0.01348298546457117,
+    "ph_trend_stderr_per_decade": 0.0005275962532206544,
+    "n_surface_ph_samples": 269,
+    "sep_minus_apr_mean_surface_ph": 0.0222
   },
   "B_eia": {
     "april_min_hour": null,
